@@ -14,10 +14,24 @@ Terminologisesti luokassa ominaisuuksia kutsutaan kentiksi (field) ja vasta luok
 
 Kun luokkaan tai ylipäätänsä C#-ohjelmaan määritellään ominaisuuksia ne ovat muuttujia (variable). Käännettävissä ohjelmointikielissä muuttujien tietotyyppi on määriteltävä (type definition) ennen kuin muuttujalle annetaan arvo. Useimmissa tulkkikielissä tyyppi määräytyy silloin kun muuttujalle annetaan arvo (set value).
 
+## Yksinkertaiset tietotyypit
+
 | Englanti | Suomi | Käyttötarkoitus |
 |---|---|---|
-int | kokonaisluku | Numerot ilman desimaaliosaa, esim 5
-char | Kirjain | Yksittäinen merkki, esim. "k"
+int | kokonaisluku 32 bittiä, mukana etumerkki | Numerot ilman desimaaliosaa, esim. 5, 
+long | kokonaisluku 64 bittiä, mukana etumerkki | 
+char | Kirjain | Yksittäinen merkki, esim. "k", huomaa kirjoitusasun lainausmerkit
+string | merkkijono | Useammasta kirjaimesta koostuva teksti, esim. "Joonatan" voidaan myös käyttää puolilainausmerkkejä tarvittaessa, esim. 'Joonatan "nörtti" Hiltunen' suositeltavaa on kuitenkin käyttää täysiä lainausmerkkejä "Joonatan's favourite language is Python"
+bool | totuusarvo | Boolen algebran totuusarvot true (tosi) ja false (epätosi)
+decimal | desimaaliluku | Suuri numeerinen tarkkuus max 29 numeroa
+float | perustarkkuuden liukuluku | Tarkkuus max 9 numeroa
+double | kaksoistarkkuuden liukuluku | Tarkkuus max 17 numeroa
+
+> :bulb: Kokonaislukuja on useita. Jos haluaa pelkästään positiivisia lukuja voi lisätä tietotyypin eteen u-kirjaimen (unsigned, etumerkitön). Tämän eteen voi vielä lisätä n-kirjaimen (native), jolloin saadaan käyttöjärjestelmän maksimi.
+
+Täydellinen dokumentaatio löytyy: https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/value-types
+
+
 
 
 
